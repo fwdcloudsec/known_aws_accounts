@@ -767,3 +767,7 @@
 - name: 'Matilda'
   source: ['https://docs.matildacloud.com/docs/es-mx/step-by-step-guide']
   accounts: ['046692759124']
+- name: 'AWS FPGA public images'
+  type: 'aws'
+  source: ['https://github.com/aws/aws-fpga/blob/e023d3b325a1c2215f30a16d7865322daa820929/hdk/docs/AWS_CLI_FPGA_Commands.md']
+  accounts: ['095707098027']
