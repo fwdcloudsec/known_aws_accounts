@@ -770,3 +770,33 @@
   type: 'aws'
   source: ['https://github.com/aws/aws-fpga/blob/e023d3b325a1c2215f30a16d7865322daa820929/hdk/docs/AWS_CLI_FPGA_Commands.md']
   accounts: ['095707098027']
+- name: 'Amplitude'
+  source: ['https://amplitude.com/docs/data/source-catalog/amazon-s3']
+  accounts: ['358203115967', '202493300829']
+- name: 'Coralogix'
+  source: ['https://coralogix.com/docs/user-guides/data-flow/s3-archive/connect-s3-archive/']
+  accounts: ['625240141681', '739076534691', '025066248247', '309801239943']
+- name: 'Airbyte'
+  source: ['https://docs.airbyte.com/integrations/destinations/s3']
+  accounts: ['094410056844']
+- name: 'Cast AI'
+  source: ['https://docs.cast.ai/docs/cloud-permissions']
+  accounts: ['809060229965', '938497872000', '613629725967', '026818612400']
+- name: 'Immuta'
+  source: ['https://documentation.immuta.com/SaaS/configuration/integrations/amazon-s3-integration']
+  accounts: ['475806706894']
+- name: 'Harness'
+  source: ['https://developer.harness.io/cloud-cost-management/references/onboarding/aws']
+  accounts: ['891928451355']
+- name: 'Statsig'
+  source: ['https://docs.statsig.com/data-warehouse-ingestion/s3']
+  accounts: ['999689269917']
+- name: 'Weights & Biases'
+  source: ['https://docs.coreweave.com/guides/hosting/data-security/secure-storage-connector']
+  accounts: ['725579432336', '830241207209']
+- name: 'Prowler'
+  source: ['https://github.com/prowler-cloud/prowler/blob/master/permissions/templates/cloudformation/prowler-scan-role.yml']
+  accounts: ['232136659152']
+- name: 'Vantage'
+  source: ['https://github.com/vantage-sh/terraform-aws-vantage-integration']
+  accounts: ['630399649041']
