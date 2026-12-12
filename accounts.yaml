@@ -406,8 +406,8 @@
   source: ['https://orcasecurity.force.com/s/article/Orca-Scanner-Accounts-for-AWS-Trusted-Entities?topic=Onboarding&subtopic=AWS&article=Orca-Scanner-Accounts-for-AWS-Trusted-Entities']
   accounts: ['976280145156', '727815099310', '553950354547', '135916806842', '463932680998', '784971140435']
 - name: 'Barracuda Networks'
-  source: ['https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-partner-providers.html']
-  accounts: ['151784055945']
+  source: ['https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-partner-providers.html', 'https://docs.access.barracuda.com/en/articles/5025884-install-proxy-in-aws-ha']
+  accounts: ['151784055945', '766535289950']
 - name: 'Check Point'
   source: ['https://docs.aws.amazon.com/securityhub/latest/userguide/securityhub-partner-providers.html']
   accounts: ['758245563457']
@@ -800,3 +800,12 @@
 - name: 'Vantage'
   source: ['https://github.com/vantage-sh/terraform-aws-vantage-integration']
   accounts: ['630399649041']
+- name: 'Daytona'
+  source: ['https://www.daytona.io/docs/en/snapshots/', 'https://github.com/daytonaio/helm-charts/blob/main/charts/daytona-region/README.md']
+  accounts: ['967657494466']
+- name: 'Cursor'
+  source: ['https://cursor.com/docs/cloud-agent/security-network', 'https://docs.grok.com/build/agents-window/cloud-agent/security-network']
+  accounts: ['289469326074']
+- name: 'StreamNative'
+  source: ['https://github.com/streamnative/terraform-managed-cloud/blob/main/modules/aws/vendor-access/variables.tf', 'https://docs.streamnative.io/cloud/clusters/byoc/grant-vendor-access/byoc-on-aws/byoc-aws-access']
+  accounts: ['311022431024']
