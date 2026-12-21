@@ -809,3 +809,6 @@
 - name: 'StreamNative'
   source: ['https://github.com/streamnative/terraform-managed-cloud/blob/main/modules/aws/vendor-access/variables.tf', 'https://docs.streamnative.io/cloud/clusters/byoc/grant-vendor-access/byoc-on-aws/byoc-aws-access']
   accounts: ['311022431024']
+- name: '1Password'
+  source: ['https://support.1password.com/device-trust-configuring-amazon-s3/']
+  accounts: ['516897320088']
