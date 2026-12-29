@@ -812,3 +812,6 @@
 - name: '1Password'
   source: ['https://support.1password.com/device-trust-configuring-amazon-s3/']
   accounts: ['516897320088']
+- name: 'DBT'
+  source: ['https://docs.getdbt.com/docs/platform/secure/private-connectivity/aws/aws-postgres']
+  accounts: ['346425330055']
